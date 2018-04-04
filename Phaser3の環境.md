@@ -10,10 +10,18 @@ Phaser3用の環境についてです。
   - Lubuntuコミュニティーサポート 2023年4月まで
 
 # インストールするもの
+- n+nodejs
+- Atom
+  - gdebi
+    - Debian Packageをインストールする際に、依存関係を自動的に解決してくれるツール
+  - Atom
+  - atom-html-preview, emmet, atom-ternjs
+- Google Chrome
 - Phaser3
 - Phaser3のボイラープレート
-- Atom
-- Atom Tern
-- Phaser3のスニペット
-- nodejs
+
+## 検討
+- grunt
+- http-server(多分いらない)
+- php
 - webpack
