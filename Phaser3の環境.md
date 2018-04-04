@@ -30,3 +30,26 @@ Phaser3用の環境についてです。
 - grunt
 - php
 - webpack
+
+# チュートリアルの進め方
+- サンプルを実行する
+- 新規プロジェクトを作成する
+- 一通りの開発操作
+- Cocoonを使ったスマホへのビルド
+- プログラミング入門
+- ゲームとは
+- ミニゲームの企画
+- シーンの管理
+- 開発
+- ビルド
+- 公開
+
+# ボイラープレートについて
+Cocoonでビルドできるものが欲しい。
+
+- Phaser3のボイラープレートのまとめ
+  - http://www.html5gamedevs.com/topic/35798-phaser-3-boilerplates-starters-list-discussion-and-features/
+- PhaserをCocoonでビルドする手順
+  - https://www.joshmorony.com/building-html5-games-for-mobile-with-cocoon-js/
+
+
