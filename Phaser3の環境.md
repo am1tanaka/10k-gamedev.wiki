@@ -12,16 +12,20 @@ Phaser3用の環境についてです。
 # インストールするもの
 - n+nodejs
 - Atom
-  - gdebi
-    - Debian Packageをインストールする際に、依存関係を自動的に解決してくれるツール
-  - Atom
+  - Atom(apt-getからのインストールに変更)
   - atom-html-preview, emmet, atom-ternjs
 - Google Chrome
-- Phaser3
+- http-server
+- Phaser3テンプレート
+  - https://github.com/photonstorm/phaser3-project-template
+  - 最初の学習に利用する簡潔なもの
 - Phaser3のボイラープレート
+  - https://github.com/nkholski/phaser3-es6-webpack
+  - ES6などが扱えるフルパッケージ
+  - シーンの構築や、スマホアプリへのビルドの際に利用
+  - サンプルが著作権的にアウトなので、他のものも探す
 
 ## 検討
 - grunt
-- http-server(多分いらない)
 - php
 - webpack
