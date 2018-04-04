@@ -11,6 +11,7 @@ Phaser3用の環境についてです。
 
 # インストールするもの
 - n+nodejs
+- yarn(追加)
 - Atom
   - Atom(apt-getからのインストールに変更)
   - atom-html-preview, emmet, atom-ternjs
